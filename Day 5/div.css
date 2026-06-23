@@ -1,0 +1,21 @@
+body {
+  background-color: rgb(164, 110, 214);
+}
+div.Section1 {
+  background-color: black;
+  color: white;
+}
+div.Section2 {
+  background-color: yellow;
+  color: brown;
+}
+.Selection1 h1 {
+  text-align: center;
+  background-color: aqua;
+  color: black;
+}
+.Selection2 h1 {
+  text-align: center;
+  background-color: red;
+  color: white;
+}
